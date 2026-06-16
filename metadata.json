@@ -1,0 +1,6 @@
+{
+  "name": "Student Performance Analytics Studio",
+  "description": "An interactive end-to-end data analytics suite showcasing Excel modeling, SQL queries, Python notebooks, and dynamic Power BI dashboard reporting for student academic metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
